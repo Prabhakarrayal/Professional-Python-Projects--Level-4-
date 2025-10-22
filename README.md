@@ -179,7 +179,9 @@ flask-quote-of-the-day/
 
     app.py
 
-```pyhton
+
+```python
+
 # You must install Flask first: pip install Flask
 from flask import Flask, render_template
 import random
