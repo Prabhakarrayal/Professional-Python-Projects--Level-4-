@@ -2,7 +2,7 @@
 
 This repository marks the transition from single-file scripts to structured, multi-file applications. Each project here is a complete, end-to-end tool that demonstrates the ability to architect and build software—a critical skill for any professional developer role.
 
-## Project 1: Command-Line Task Manager
+## Project 1: Command-Line Task Manager 
 
 This project is a robust command-line application for managing a to-do list. It saves tasks to a JSON file, allowing for persistent storage between sessions.
 
